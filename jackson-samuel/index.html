@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jackson Samuel — Pintura e Pisos | São Gonçalo e Rio de Janeiro</title>
+<meta name="description" content="Pintura, piso vinílico, piso autonivelante e piso elevado em São Gonçalo e Rio de Janeiro. Orçamento pelo WhatsApp.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#111214;--card:#1b1d20;--gold:#f5a623;--txt:#f4f4f2;--mut:#b9bcbf}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(17,18,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid #2a2c2f;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo span{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#161310;font-weight:700;padding:13px 26px;border-radius:999px;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(245,166,35,.35)}
+.btn-wpp{background:#25d366;color:#0b2e1a}
+.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(ellipse at top,#26241c 0%,var(--bg) 65%)}
+.avatar{width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);margin-bottom:22px}
+h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.15;font-weight:800}
+h1 span{color:var(--gold)}
+.sub{color:var(--mut);font-size:1.12rem;max-width:640px;margin:18px auto 30px}
+.ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);text-align:center;margin-bottom:10px}
+.lead{text-align:center;color:var(--mut);max-width:620px;margin:0 auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid #2a2c2f;border-radius:18px;padding:28px 24px}
+.card .ic{font-size:2rem;margin-bottom:14px}
+.card h3{margin-bottom:8px;font-size:1.15rem}
+.card p{color:var(--mut);font-size:.97rem}
+.sobre{background:#17181b;border-top:1px solid #2a2c2f;border-bottom:1px solid #2a2c2f}
+.sobre p{max-width:720px;margin:0 auto 16px;color:var(--mut);font-size:1.05rem;text-align:center}
+.sobre strong{color:var(--txt)}
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.passo{text-align:center;padding:10px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--gold);color:#161310;font-weight:800;font-size:1.3rem;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.passo p{color:var(--mut)}
+.final{text-align:center;padding:64px 0;background:radial-gradient(ellipse at bottom,#26241c 0%,var(--bg) 70%)}
+footer{border-top:1px solid #2a2c2f;padding:28px 0;text-align:center;color:var(--mut);font-size:.92rem}
+footer a{color:var(--gold);text-decoration:none}
+.float-wpp{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:20}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo">JACKSON <span>SAMUEL</span></div>
+<a class="btn" href="https://wa.me/5521995958987?text=Fala%20Jackson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<img class="avatar" src="data:image/jpeg;base64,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" alt="Jackson Samuel">
+<h1>Sua obra feita com <span>capricho</span>, do começo ao fim.</h1>
+<p class="sub">Pintura e pisos em São Gonçalo e no Rio de Janeiro. Atendimento direto comigo, sem enrolação: você fala, eu vou, eu faço.</p>
+<div class="ctas">
+<a class="btn btn-wpp" href="https://wa.me/5521995958987?text=Fala%20Jackson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Chamar no WhatsApp</a>
+<a class="btn" href="https://instagram.com/jackson_samuel777" target="_blank" rel="noopener">Ver meu Instagram</a>
+</div>
+</div></div>
+
+<section><div class="wrap">
+<h2>O que eu faço</h2>
+<p class="lead">Quatro frentes, um compromisso só: entregar limpo, no prazo combinado e com acabamento de verdade.</p>
+<div class="grid">
+<div class="card"><div class="ic">🎨</div><h3>Pintura</h3><p>Paredes, tetos, portas e fachadas. Preparação da superfície, massa, lixamento e pintura com acabamento fino.</p></div>
+<div class="card"><div class="ic">🪵</div><h3>Piso vinílico</h3><p>Instalação de piso vinílico clicado e colado, com recortes precisos e rodapé alinhado.</p></div>
+<div class="card"><div class="ic">✨</div><h3>Piso autonivelante</h3><p>Nivelamento de contrapiso para deixar a base lisa e pronta para receber o revestimento final.</p></div>
+<div class="card"><div class="ic">🧱</div><h3>Piso elevado</h3><p>Montagem de piso elevado para escritórios e ambientes técnicos, com nivelamento e acabamento.</p></div>
+</div>
+</div></section>
+
+<section class="sobre"><div class="wrap">
+<h2>Quem faz é quem atende</h2>
+<p>Sou o <strong>Jackson Samuel</strong>, pintor em São Gonçalo construindo meu caminho para virar empreiteiro — <strong>do zero, sem desistir</strong>.</p>
+<p>Quando você me chama, não fala com atendente nem com robô: fala comigo. Eu mesmo vou olhar o serviço, passo o orçamento e executo. Minha palavra e meu nome estão em cada parede que eu entrego.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Como funciona</h2>
+<p class="lead">Simples, do jeito que obra tinha que ser.</p>
+<div class="passos">
+<div class="passo"><div class="num">1</div><h3>Você chama</h3><p>Manda mensagem no WhatsApp contando o que precisa, com foto ou vídeo do local.</p></div>
+<div class="passo"><div class="num">2</div><h3>Orçamento claro</h3><p>Eu avalio, vou até o local se precisar e passo o valor fechado, sem surpresa depois.</p></div>
+<div class="passo"><div class="num">3</div><h3>Obra entregue</h3><p>Executo com capricho, deixo o ambiente limpo e só considero pronto quando você aprova.</p></div>
+</div>
+</div></section>
+
+<div class="final"><div class="wrap">
+<h2>Bora tirar sua obra do papel?</h2>
+<p class="lead">Me chama no WhatsApp e me conta o que você precisa. Respondo pessoalmente.</p>
+<a class="btn btn-wpp" href="https://wa.me/5521995958987?text=Fala%20Jackson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Pedir orçamento agora</a>
+</div></div>
+
+<footer><div class="wrap">
+Jackson Samuel — Pintura e Pisos · São Gonçalo / Rio de Janeiro<br>
+WhatsApp <a href="https://wa.me/5521995958987" target="_blank" rel="noopener">(21) 99595-8987</a> · Instagram <a href="https://instagram.com/jackson_samuel777" target="_blank" rel="noopener">@jackson_samuel777</a>
+</div></footer>
+
+<a class="float-wpp" href="https://wa.me/5521995958987?text=Fala%20Jackson!%20Quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+</body>
+</html>
